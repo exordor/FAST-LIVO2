@@ -93,6 +93,9 @@ find_package(catkin REQUIRED COMPONENTS
   image_transport
 )
 
+# patch PCL_DIR
+set(PCL_DIR "/usr/lib/aarch64-linux-gnu/cmake/pcl")
+
 find_package(Eigen3 REQUIRED)
 find_package(PCL REQUIRED)
 find_package(OpenCV REQUIRED)
